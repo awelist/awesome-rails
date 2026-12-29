@@ -1,35 +1,35 @@
-# Awesome Rails (Ruby on Rails) [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Rails (Ruby on Rails)
 
-[![DOI](https://zenodo.org/badge/1114189104.svg)](https://doi.org/10.5281/zenodo.19681706) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1114189104.svg)](https://doi.org/10.5281/zenodo.19681706)
+
+## Table of Contents
+
+- [Official Resources](#official-resources)
+- [Starter Kits & Templates](#starter-kits-templates)
+- [Authentication & Authorization](#authentication-authorization)
+- [APIs, GraphQL & Serialization](#apis-graphql-serialization)
+- [Background Jobs & Queues](#background-jobs-queues)
+- [Front-End & Full-Stack Enhancements](#front-end-full-stack-enhancements)
+- [Testing & Quality Assurance](#testing-quality-assurance)
+- [Database, ORM & Caching](#database-orm-caching)
+- [Security](#security)
+- [Deployment & DevOps](#deployment-devops)
+- [Monitoring, Debugging & Error Tracking](#monitoring-debugging-error-tracking)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of frameworks, gems, tools, libraries, templates, engines, and learning resources for building modern web applications with **Ruby on Rails**.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Official Resources](#official-resources)
-- [Starter Kits & Templates](#starter-kits--templates)
-- [Authentication & Authorization](#authentication--authorization)
-- [APIs, GraphQL & Serialization](#apis-graphql--serialization)
-- [Background Jobs & Queues](#background-jobs--queues)
-- [Front-End & Full-Stack Enhancements](#front-end--full-stack-enhancements)
-- [Testing & Quality Assurance](#testing--quality-assurance)
-- [Database, ORM & Caching](#database-orm--caching)
-- [Security](#security)
-- [Deployment & DevOps](#deployment--devops)
-- [Monitoring, Debugging & Error Tracking](#monitoring-debugging--error-tracking)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Official Resources
 
@@ -122,16 +122,19 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [GoRails](https://gorails.com/) – Screencasts covering Rails, Turbo, Devise, and full-stack development.
 - [RailsCasts (Archive)](http://railscasts.com/) – Classic Rails tutorials with timeless best practices.
 - [Build With Hotwire](https://www.buildwithhotwire.com/) – Tutorials on Hotwire, Turbo, and modern Rails UX patterns.
 
 ### Guides
+
 - [Rails Guides](https://guides.rubyonrails.org/) – Comprehensive official documentation for Rails features.
 - [Everyday Rails Testing](https://everydayrails.com/) – Practical testing strategies with RSpec.
 - [The Ruby on Rails Tutorial](https://www.railstutorial.org/book) – Full introduction to Rails app development.
 
 ### Courses
+
 - *The Complete Ruby on Rails Developer Course* – Comprehensive Udemy course on Rails and Ruby fundamentals.
 - *Full-Stack Rails Developer Bootcamp* – Career-track training for Rails development.
 - *Hotwire + Rails Mastery* – Course focused on modern Rails frontends.
@@ -151,4 +154,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
